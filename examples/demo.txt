@@ -1,0 +1,11 @@
+# All values in this file are fictional test data.
+password = "DemoPass123!"
+api_key = "AIzaDEMODEMODEMODEMODEMODEMODEMODEMOXYZ" 
+token = "ghp_DEMODEMODEMODEMODEMODEMODEMODEMODEMO"
+gitlab_token = "glpat-DEMODEMODEMODEMODEMO"
+session = "eyDemoHeader123.eyDemoPayload123.DemoSignature123"
+-----BEGIN RSA PRIVATE KEY-----
+FAKE-EXAMPLE-NOT-A-REAL-PRIVATE-KEY
+-----END RSA PRIVATE KEY-----
+auth_token = 'example-demo-token-123'
+api_key = "demo-api-key-123"
